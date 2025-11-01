@@ -1,0 +1,28 @@
+# Système d’alerte IoT pour la détection de fumée
+
+## Présentation
+Ce projet a pour but de concevoir un système IoT capable de détecter la fumée dans un environnement intérieur et d’envoyer une alerte automatique à une plateforme connectée (web ou mobile).
+
+## Objectifs
+- Détecter la fumée à l’aide d’un capteur MQ-2  
+- Transmettre les données via Wi-Fi ou MQTT  
+- Alerter l’utilisateur par e-mail ou notification  
+- Sauvegarder les événements dans une base de données  
+
+## Schéma général du système
+![Schéma du système](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Arduino_circuit_example.svg/1200px-Arduino_circuit_example.svg.png)
+
+## Équipe du projet
+| Nom | Rôle |
+|------|------|
+| Fatos | Responsable documentation |
+| Membre 2 | Développeur IoT |
+| Membre 3 | Interface web |
+
+## Navigation
+- [[Modules techniques]]
+- [[Documentation]]
+- [[Tests et validations]]
+- [[Bilan du projet]]
+
+__TOC__
